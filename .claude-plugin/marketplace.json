@@ -1,0 +1,11 @@
+{
+  "name": "text-stylizers",
+  "owner": { "name": "Igor Kolchinskii", "url": "https://github.com/leosnake2208" },
+  "plugins": [
+    {
+      "name": "text-stylizers",
+      "source": "./",
+      "description": "Russian-voice text stylizers: batiushka-radonezh, dorevolyutsionny-sovetchik, vysokiy-lurkoyaz."
+    }
+  ]
+}

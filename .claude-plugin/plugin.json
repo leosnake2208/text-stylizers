@@ -1,0 +1,10 @@
+{
+  "name": "text-stylizers",
+  "version": "1.0.0",
+  "description": "Rewrite any text in recognisable Russian voices: a provincial Orthodox priest, a pre-revolutionary «Совѣтчикъ», mature Lurkmore. Each stylizer has 0–10 intensity axes.",
+  "author": { "name": "Igor Kolchinskii", "url": "https://github.com/leosnake2208" },
+  "homepage": "https://github.com/leosnake2208/text-stylizers",
+  "repository": "https://github.com/leosnake2208/text-stylizers",
+  "license": "MIT",
+  "keywords": ["skills", "stylization", "russian", "humor", "writing"]
+}
